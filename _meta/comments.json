@@ -4660,5 +4660,6 @@
 {"id":7828862675,"issue":7606,"user":"AenBleidd","created_at":"2026-12-18T03:12:36Z","updated_at":"2026-12-18T03:12:36Z","html_url":"https://github.com/BOINC/boinc/issues/7606#issuecomment-7828862675","body":"@revocat10n, we do use libcurl for network communications."},
 {"id":7831169521,"issue":7606,"user":"revocat10n","created_at":"2026-12-18T05:22:17Z","updated_at":"2026-12-18T05:22:17Z","html_url":"https://github.com/BOINC/boinc/issues/7606#issuecomment-7831169521","body":"Then you agree this is a `bug` because OCSP is not using proxy, right?"},
 {"id":7834913130,"issue":7606,"user":"AenBleidd","created_at":"2026-12-18T08:26:39Z","updated_at":"2026-12-18T08:26:39Z","html_url":"https://github.com/BOINC/boinc/issues/7606#issuecomment-7834913130","body":"@revocat10n, I don't know yet, this needs further investigation, that is why this ticket has 'Validate' label."},
-{"id":7842752032,"issue":7571,"user":"lfield","created_at":"2026-12-18T14:07:25Z","updated_at":"2026-12-18T14:07:25Z","html_url":"https://github.com/BOINC/boinc/pull/7571#issuecomment-7842752032","body":"LGTM"}
+{"id":7842752032,"issue":7571,"user":"lfield","created_at":"2026-12-18T14:07:25Z","updated_at":"2026-12-18T14:07:25Z","html_url":"https://github.com/BOINC/boinc/pull/7571#issuecomment-7842752032","body":"LGTM"},
+{"id":7873310134,"issue":7610,"user":"AenBleidd","created_at":"2026-12-19T19:27:02Z","updated_at":"2026-12-19T19:27:02Z","html_url":"https://github.com/BOINC/boinc/pull/7610#issuecomment-7873310134","body":"@davidpanderson, please review"}
 ]
